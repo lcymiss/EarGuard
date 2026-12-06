@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_screen">#0F1417</color>
+    <color name="bg_card">#182026</color>
+    <color name="bg_surface_subtle">#222D35</color>
+    <color name="divider">#28353E</color>
+
+    <color name="text_primary">#EFF4F6</color>
+    <color name="text_secondary">#A3B4BE</color>
+    <color name="text_muted">#70828D</color>
+
+    <color name="brand_teal">#2DD4BF</color>
+    <color name="brand_teal_soft">#133835</color>
+    <color name="brand_amber">#FBBF24</color>
+    <color name="brand_amber_soft">#3B2E10</color>
+    <color name="brand_coral">#FB7185</color>
+    <color name="brand_coral_soft">#3E1621</color>
+    <color name="brand_blue">#60A5FA</color>
+    <color name="brand_blue_soft">#172B49</color>
+
+    <color name="ring_track">#25333B</color>
+</resources>

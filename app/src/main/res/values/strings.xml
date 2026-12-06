@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">护耳计时</string>
+    <string name="subtitle_app">入耳式耳机护耳助手</string>
+    <string name="channel_status_name">护耳实时监测</string>
+    <string name="channel_status_desc">在状态栏常驻显示耳机通道识别与当前佩戴计时</string>
+    <string name="channel_alert_name">护耳休息提醒</string>
+    <string name="channel_alert_desc">佩戴入耳式耳机达到设定时长后，通过顶部弹窗与震动提醒休息</string>
+</resources>

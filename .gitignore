@@ -1,0 +1,18 @@
+# Local SDK / IDE configuration (never commit local paths)
+local.properties
+*.iml
+.idea/
+.DS_Store
+
+# Gradle build outputs & caches
+.gradle/
+build/
+app/build/
+captures/
+.cxx/
+
+# Local compiled APK copies in project root
+*.apk
+*.aab
+*.jks
+*.keystore

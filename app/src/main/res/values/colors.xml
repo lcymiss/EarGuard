@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_screen">#F4F7F8</color>
+    <color name="bg_card">#FFFFFF</color>
+    <color name="bg_surface_subtle">#EEF3F5</color>
+    <color name="divider">#E3EAED</color>
+
+    <color name="text_primary">#152026</color>
+    <color name="text_secondary">#5B6B74</color>
+    <color name="text_muted">#8A99A2</color>
+
+    <color name="brand_teal">#0D9488</color>
+    <color name="brand_teal_soft">#E0F5F2</color>
+    <color name="brand_amber">#D97706</color>
+    <color name="brand_amber_soft">#FEF3C7</color>
+    <color name="brand_coral">#E11D48</color>
+    <color name="brand_coral_soft">#FFE4E6</color>
+    <color name="brand_blue">#2563EB</color>
+    <color name="brand_blue_soft">#DBEAFE</color>
+
+    <color name="ring_track">#E2ECEE</color>
+    <color name="ic_launcher_bg">#0D9488</color>
+</resources>
